@@ -5,7 +5,7 @@ C='bg_color=0d1210&title_color=34d399&icon_color=34d399&text_color=dbe5e0&border
 R='https://github-readme-stats.vercel.app/api'
 baixa() {
   for t in 1 2 3 4; do
-    if curl -sfL -m 20 -o "$1.tmp" "$2" && grep -q '</svg>' "$1.tmp" && ! grep -qiE 'something went wrong|could not fetch|rate limit' "$1.tmp"; then
+    if curl -sfL -m 20 -o "$1.tmp" "$2" && grep -q '</svg>' "$1.tmp" && ! grep -qiE 'something went wrong|could not fetch|rate limit|no description provided' "$1.tmp"; then
       mv "$1.tmp" "$1.svg"; echo "ok $1"; return
     fi
     sleep $((t * 3))
