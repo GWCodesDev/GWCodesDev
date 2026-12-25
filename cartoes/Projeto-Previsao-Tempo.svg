@@ -100,7 +100,7 @@
     
 
     <text class="description" x="25" y="-5">
-      <tspan dy="1.2em" x="25">Previsão do tempo de qualquer cidade, em React</tspan>
+      <tspan dy="1.2em" x="25">Previs&#227;o do tempo de qualquer cidade, em React</tspan>
     </text>
 
     <g transform="translate(30, 65)">
